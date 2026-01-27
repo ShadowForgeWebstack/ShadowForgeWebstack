@@ -4,7 +4,7 @@ Infraestrutura de anonimização para desenvolvedores que desejam publicar proje
 
 ```
 
-ShadowForgeWebstack.rf.gd/painel/
+dash.ShadowForgeWebstack.qzz.io/
 
 ```
 
